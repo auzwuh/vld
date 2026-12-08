@@ -683,3 +683,24 @@ footer {
   .course-card { padding: var(--spacing-24) var(--spacing-20); }
   .timeline li { grid-template-columns: 1fr; gap: 2px; }
 }
+
+/* ---------- Course switch + ended status ---------- */
+.status--ended { background: var(--color-soft-mist); }
+.switch {
+  border: 1px solid var(--color-carbon);
+  border-radius: var(--radius-3xl);
+  background: var(--color-paper-white);
+  padding: var(--spacing-32) var(--spacing-28);
+  max-width: 880px;
+  margin: 0 auto;
+}
+.switch h2 {
+  font-size: var(--text-heading-sm);
+  line-height: var(--leading-heading-sm);
+  margin: 0 0 var(--spacing-16);
+}
+.switch p { margin: 0 0 var(--spacing-12); font-size: 16px; line-height: 1.5; }
+.switch p:last-child { margin-bottom: 0; }
+@media (max-width: 640px) {
+  .switch { padding: var(--spacing-24) var(--spacing-20); }
+}
