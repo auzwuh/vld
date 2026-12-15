@@ -704,3 +704,42 @@ footer {
 @media (max-width: 640px) {
   .switch { padding: var(--spacing-24) var(--spacing-20); }
 }
+
+/* ---------- Evidence screenshots ---------- */
+.section-head { max-width: 880px; margin: 0 auto var(--spacing-32); text-align: center; }
+.section-head .eyebrow { margin-bottom: var(--spacing-12); }
+.section-head h2 { margin: 0 0 var(--spacing-12); }
+.section-head p { margin: 0 auto; max-width: 600px; font-size: 16px; line-height: 1.5; }
+.shots {
+  display: grid;
+  gap: var(--spacing-24);
+  max-width: 880px;
+  margin: 0 auto;
+}
+.shot {
+  margin: 0;
+  border: 1px solid var(--color-carbon);
+  border-radius: var(--radius-3xl);
+  background: var(--color-paper-white);
+  overflow: hidden;
+}
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--color-carbon);
+}
+.shot img[src*="challenge"] { max-width: 520px; margin: 0 auto; border-left: 1px solid var(--color-carbon); border-right: 1px solid var(--color-carbon); }
+.shot figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-8);
+  padding: var(--spacing-20) var(--spacing-28) var(--spacing-24);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.shot figcaption .eyebrow { margin: 0; }
+@media (max-width: 640px) {
+  .shot figcaption { padding: var(--spacing-16) var(--spacing-20) var(--spacing-20); }
+}
